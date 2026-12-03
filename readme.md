@@ -95,3 +95,7 @@ Ball_Game/
 └── readme.md
 ```
 
+## Contact
+
+For any questions, bugs, or issues related to this project, contact me at
+azoxlevrai@gmail.com.
