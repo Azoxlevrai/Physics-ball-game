@@ -95,6 +95,3 @@ Ball_Game/
 └── readme.md
 ```
 
-## License
-
-*(add a license of your choice, e.g. MIT)*
